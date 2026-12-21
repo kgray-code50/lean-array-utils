@@ -1,0 +1,7 @@
+# kgray-code50 local ignores (6aa7fe)
+node_modules/
+dist/
+*.tsbuildinfo
+coverage/
+.turbo/
+.env.local
